@@ -129,7 +129,7 @@
     /* header styles */
     header{
         padding-bottom: 3rem;
-        background-color: antiquewhite;
+        background-color: #faebd7;
         display: grid;
         grid-template-columns: 1fr auto;
         grid-template-rows: auto auto;
@@ -185,7 +185,7 @@
 
     li a:hover{
         color: whitesmoke;
-        background-color: darkred;
+        background-color: #8b0000;
         border: 1px solid darkred;
         border-radius: 10px;
     }
@@ -210,7 +210,7 @@
 
     /* set a footer background color and size */
     footer {
-        background-color: antiquewhite;
+        background-color: #faebd7;
         padding: 3rem;
     }
 
@@ -236,7 +236,7 @@
         display: flex;
         flex-direction:column;
         gap: 1rem;
-        background-color: bisque;
+        background-color: #ffe4c4;
         padding: 2rem 8rem 2rem 8rem;
     }
 

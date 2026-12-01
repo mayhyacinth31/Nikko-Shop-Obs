@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikko Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <!-- for the light/dark mode icons (below link) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <!-- button for the light and dark mode -->
+    <div id="light-dark">
+    <header>
+        <button aria-label="change to dark mode" id="mode-toggle">
+            <i class="fas fa-sun" id="light"></i>
+            <i class="fas fa-moon" id="dark"></i>
+        </button>
+        <!-- header content, h1/nav -->
+            <h1>Nikko Shop</h1>
+            <nav>
+                <ul>
+                    <!-- link each to their corresponding section -->
+                    <li ><a href="#about" class="navList">About Us</a></li>
+                    <li ><a href="#shop" class="navList">Shop</a></li>
+                    <li ><a href="#guess-game" class="navList">Win a Coupon</a></li>
+                    <li> <a href="#contact" class="navList">Contact</a></li>
+                </ul>
+            </nav>
+    </header>
+    <main>
+        <!-- wrapper class to style the body -->
+        <div class="wrapper">
+            <!-- about section -->
+            
+                <h2>About Us</h2>
+                <section id="about">
+                <p>
+                    Nikko Shop is dedicated to providing quality service and product.
+                    We specialize in t-shirts, jackets, and sweatpants. Check out some of 
+                    our clothing options below!
+                </p>
+                <p>
+                    All items delivered within 8 to 12 business days. Orders above $20.00
+                     will receive free shipping! For any questions or comments, please refer
+                      to our contact form at the bottom of the page. Thank you!
+                </p>
+            </section>
+            <!-- section for the shop. includes the product image, title, and description -->
+            <section id="shop">
+                <h2>Shop</h2>
+                <p>Browse our products:</p>
+                <!-- shop sections -->
+
+                 <!-- cat tee section -->
+                <div id="cat" class="shop">
+                    <h3>Cat Tee</h3>
+                    <img src="images/cat_tee.png" alt="cat tee">
+                    <div class="bullets">
+                        <ul>
+                            <li>100% Cotton</li>
+                            <li>Quality Cat Image Print</li>
+                            <li>Sizes XS, Small, Medium, Large, XL, 2XL</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- dog tee section -->
+                <div id="dog" class="hidden shop">
+                    <h3>Dog Tee</h3>
+                    <img src="images/dog_tee.png" alt="dog tee">
+                    <div class="bullets">
+                        <ul>
+                            <li>100% Cotton</li>
+                            <li>Quality Dog Image Print</li>
+                            <li>Sizes in Stock: XS, Small, Medium, Large, XL</li>
+                        </ul>
+                        
+                    </div>
+                </div>
+                <!-- lion tee section -->
+                <div id ="wildcat" class="hidden shop">
+                    <h3>Wild Cat Tee</h3>
+                    <img src="images/bigcat_tee.png" alt="Lion tee">
+                    <div class="bullets">
+                        <ul>
+                            <li>100% Cotton</li>
+                            <li>Quality Lion Image Print</li>
+                            <li>Sizes in Stock: XS, Small, Medium, XL</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- wolf tee section -->
+                <div id="wilddog" class="hidden shop">
+                    <h3>Wild Dog Tee</h3>
+                    <img src="images/wolf_tee.png" alt="Wolf tee">
+                    <div class="bullets">
+                        <ul>
+                            <li>100% Cotton</li>
+                            <li>Quality Wolf Image Print</li>
+                            <li>Sizes in Stock: Small, Medium, Large, 2XL</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- other items links to change the display -->
+                <section id="options">
+                    <a href="#shop" id="catLink"> <img src="images/cat_tee.png" alt="cat tee"></a>
+                    <a href="#shop" id="dogLink"> <img src="images/dog_tee.png" alt="dog tee"></a>
+                    <a href="#shop" id="wildCatLink"> <img src="images/bigcat_tee.png" alt="lion tee"></a>
+                    <a href="#shop" id="wildDogLink"><img src="images/wolf_tee.png" alt="Wolf tee"></a>
+                </section>
+            </section>
+            <!-- guessing game section -->
+            <section id="guess-game">
+                <h2>Win a Coupon</h2>
+                <p>Guess the randomly generated number for 30% off your purchase!</p>
+                <!-- guessing game form -->
+                <form id="guessForm">
+                    <label for="guess-form">Guess a number 1-10</label>
+                    <input type="number" id="guess-form" name="guess-form">
+                    <input type="submit" id="guess-btn">
+                </form>
+                <p class="hidden" id="num-err">Input must be between 1 and 10!</p>
+                <!-- output number area -->
+                <p id="num-label">Randomly Generated Number:</p>
+                <div class="box">
+                    <!-- js will insert the number here -->
+                    <p id="num"></p>
+                </div>
+                <!-- winning and losing messages depending on whether or not the guess matches -->
+                <section id="win-msg">
+                    <p id="win" class="hidden">You've guessed correctly! Enjoy your discount.</p>
+                    <p id="lose" class="hidden">Incorrect guess. Try Again!</p>
+                </section>
+
+                </section>
+
+                <!-- contact section -->
+                <section id="contact" class="light_bg">
+                    <h2>Contact Us</h2>
+                    <p>Have any questions or comments? Reach out to us!</p>
+
+                    <!-- form for contact includes name, email, phone number, comments, and a preferred contact method -->
+                    <form id="contact-form">
+                        <label for="name">Full Name: <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" required>
+                        <p id="name-err" class="hidden">Please enter a valid full name</p>
+
+                        <label id="email-label" for="email">Email:</label>
+                        <input type="email" id="email" name="email">
+                        <p id="email-err" class="hidden">Please enter a valid email</p>
+
+                        <label id="phone-label" for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone">
+                        <p id="phone-err" class="hidden">Please enter a valid phone number</p>
+
+                        <label for="comments">Comments <span class="required">*</span>:</label>
+                        <textarea id="comments" name="comments" required></textarea>
+                        <p id="comm-err" class="hidden">Please enter comments relating to your inquiry</p>
+
+                        <fieldset id="radio">
+                            <legend>Preferred Contact method: <span class="required">*</span></legend>
+                                <label for="email-pref" class="radio">Email</label>
+                                    <input type="radio" id="email-pref" name="preference" value="email" checked>
+                                <label for="phone-pref">Phone</label>
+                                    <input type="radio" id="phone-pref" name="preference" value="phone">
+                        </fieldset>
+                            
+                        <!-- submit for the contact form -->
+                        <input id="submit" type="submit" value="Submit">
+
+                        <p id="confirm" class="hidden">Form Submitted Successfully, thank you!</p>
+                    </form>
+                </section>
+            </div>
+    </main>
+    <footer>
+        <!-- copyright message within the footer -->
+        <p>Copyright &copy; Nikko Shop 2026</p>
+    </footer>
+</div>
+</body>
+</html>

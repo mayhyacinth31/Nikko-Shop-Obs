@@ -144,19 +144,19 @@
                     <form id="contact-form">
                         <label for="name">Full Name: <span class="required">*</span></label>
                         <input type="text" id="name" name="name" required>
-                        <p id="name-err" class="hidden">Please enter a valid full name</p>
+                        <p id="name-err" class="hidden errorMsg">Please enter a valid full name</p>
 
                         <label id="email-label" for="email">Email:</label>
                         <input type="email" id="email" name="email">
-                        <p id="email-err" class="hidden">Please enter a valid email</p>
+                        <p id="email-err" class="hidden errorMsg">Please enter a valid email</p>
 
                         <label id="phone-label" for="phone">Phone Number:</label>
                         <input type="tel" id="phone" name="phone">
-                        <p id="phone-err" class="hidden">Please enter a valid phone number</p>
+                        <p id="phone-err" class="hidden errorMsg">Please enter a valid phone number</p>
 
                         <label for="comments">Comments <span class="required">*</span>:</label>
                         <textarea id="comments" name="comments" required></textarea>
-                        <p id="comm-err" class="hidden">Please enter comments relating to your inquiry</p>
+                        <p id="comm-err" class="hidden errorMsg">Please enter comments relating to your inquiry</p>
 
                         <fieldset id="radio">
                             <legend>Preferred Contact method: <span class="required">*</span></legend>
@@ -169,8 +169,9 @@
                         <!-- submit for the contact form -->
                         <input id="submit" type="submit" value="Submit">
 
-                        <p id="confirm" class="hidden">Form Submitted Successfully, thank you!</p>
+                        <p id="confirm" class="hidden"></p>
                     </form>
+                    
                 </section>
             </div>
     </main>

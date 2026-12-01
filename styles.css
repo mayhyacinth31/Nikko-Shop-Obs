@@ -220,6 +220,12 @@
         margin: 0 auto;
     }
 
+    #confirm {
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+    }
+
     /* for the shop options, hover styles */
     #options img:hover {
         border: 5px solid #ff9a5b;
@@ -431,7 +437,6 @@
         font-size: 1rem;
         padding: 0;
         display: flex;
-        color: red;
     }
     
 }
@@ -450,6 +455,13 @@
     /* for the invalid input error signal */
     .error {
         border: 5px solid red;
+    }
+
+    .errorMsg {
+        color: red;
+        font-size: 1rem;
+        padding: 0;
+        display: flex;
     }
 
     /* focus styles */

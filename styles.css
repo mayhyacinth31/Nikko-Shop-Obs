@@ -231,6 +231,10 @@
         border: 5px solid #ff9a5b;
     }
 
+    #shop{
+        border: 5px dotted #ff9a5b;
+    }
+
     /* general form styles */
     form {
         display: flex;
@@ -319,6 +323,7 @@
         display: grid;
         grid-template-columns: 1fr 1fr;
         grid-template-rows: 3rem 1fr;
+        
     }
 
     /* positioning for the shop's h3, image, and bullet list */

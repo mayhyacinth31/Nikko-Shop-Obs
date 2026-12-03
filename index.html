@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nikko Shop</title>
+    <meta name="author" content="May Giacinto">
+    <meta name="description" content="Quality Graphic Tees">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
     <!-- for the light/dark mode icons (below link) -->
@@ -121,6 +123,9 @@
                     <input type="submit" id="guess-btn">
                 </form>
                 <p class="hidden" id="num-err">Input must be between 1 and 10!</p>
+                <!-- to display the entered number vs winner -->
+                <p id="game-msg" class="hidden"></p>
+
                 <!-- output number area -->
                 <p id="num-label">Randomly Generated Number:</p>
                 <div class="box">
@@ -131,6 +136,7 @@
                 <section id="win-msg">
                     <p id="win" class="hidden">You've guessed correctly! Enjoy your discount.</p>
                     <p id="lose" class="hidden">Incorrect guess. Try Again!</p>
+                    
                 </section>
 
                 </section>

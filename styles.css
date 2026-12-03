@@ -1,4 +1,6 @@
 /* CSS Reset */
+/* Styles by May Giacinto */
+
 @layer reset {
     /* http://meyerweb.com/eric/tools/css/reset/ 
     v2.0 | 20110126
@@ -75,19 +77,32 @@
 
     /* controls the dark class for general background */
     .dark {
-        background-color: rgb(31, 30, 28);
+        background-color: rgb(29, 28, 26);
         color:antiquewhite;
     }
 
+
     /* controls the dark background for accent sections */
     .dark_bg {
-        background-color: rgb(94, 58, 38);
+        background-image: url(images/drk_accent_img.png);
         color:antiquewhite;
     }
 
     /* controls the light background mode for accent sections */
     .light_bg {
-        background-color:bisque;
+        background-image:url(images/accent_img.png);
+        color: black;
+    }
+
+    .light_shop_bg{
+        background-image: url(images/shop_accent.png);
+        background-size:cover;
+    }
+
+    .drk_shop {
+        background-image: url(images/drk_shop_accent.png);
+        background-size:cover;
+
     }
 
     /* class and actions for the navigation in dark mode */
@@ -99,7 +114,6 @@
         background-color: #ff9a5b;
     }
 
-
     /* light/dark mode button styles */
     #mode-toggle {
         grid-column: 2;
@@ -110,7 +124,7 @@
         height: 3rem;
         border-radius: 100px;
         margin-right: 2rem;
-        background-color:#ff9a5b;
+        background-color:#ffe2ab;
         display: flex;
         justify-content: center;
         text-align: right;
@@ -140,7 +154,6 @@
     /* header styles */
     header{
         padding-bottom: 3rem;
-        background-color: #faebd7;
         display: grid;
         grid-template-columns: 1fr auto;
         grid-template-rows: auto auto;
@@ -197,7 +210,7 @@
 
     li a:hover{
         color: whitesmoke;
-        background-color: #8b0000;
+        background-color: darkred;
         border: 1px solid darkred;
         border-radius: 10px;
     }
@@ -205,12 +218,13 @@
     /* formatting the about us section */
     #about {
         display: grid;
-        grid-template-columns: auto auto;
+        grid-template-columns: 40vw 40vw;
     }
 
     /* general image width */
     img {
         width: 30vw;
+        
     }
 
     /* for paragraphs within a dedicated section */
@@ -222,7 +236,7 @@
 
     /* set a footer background color and size */
     footer {
-        background-color: #faebd7;
+        background-color: antiquewhite;
         padding: 3rem;
     }
 
@@ -240,19 +254,21 @@
 
     /* for the shop options, hover styles */
     #options img:hover {
-        border: 5px solid #ff9a5b;
+        outline: 5px solid #ff9a5b;
     }
+    
 
     #shop{
         border: 2px dashed #ff9a5b;
     }
+
 
     /* general form styles */
     form {
         display: flex;
         flex-direction:column;
         gap: 1rem;
-        background-color: #ffe4c4;
+        background-color: bisque;
         padding: 2rem 8rem 2rem 8rem;
     }
 
@@ -313,6 +329,10 @@
         font-weight: 600;
     }
 
+    #game-msg {
+        padding-bottom: 0;
+    }
+
     /* styles for the box that the output generated number will show up in */
     .box {
         border: 5px solid #ff9a5b;
@@ -335,7 +355,6 @@
         display: grid;
         grid-template-columns: 1fr 1fr;
         grid-template-rows: 3rem 1fr;
-        
     }
 
     /* positioning for the shop's h3, image, and bullet list */
@@ -348,7 +367,8 @@
     .shop img {
         grid-row: 2;
         grid-column: 1;
-        padding: 2rem 0 3rem 3rem;
+        margin: 2rem 0 3rem 3rem;
+        border: 1rem solid #ff9a5b;
     }
 
     .shop li {
@@ -427,6 +447,7 @@
     #contact{
         border-top: #ff9a5b dotted;
         margin-bottom: 2rem;
+        padding-bottom: 2rem;
     }
 
     /* for the contact form fieldset section's alignment  */
@@ -489,4 +510,90 @@
     button:hover, nav a:hover, input:hover, textarea:hover {
         cursor:pointer;
     }
+}
+
+/* responsive code */
+@media only screen and (width < 800px){
+
+    body {
+        overflow-x: hidden;
+    }
+
+    nav {
+        grid-column: 1/2;
+        grid-row: 2;
+        margin-left: 2rem;
+    }
+
+    nav li a {
+        display: flex;
+    }
+
+    #about {
+        display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+        width: 100vw
+    }
+
+    #about p {
+        min-width: 80vw;
+    }
+
+    textarea {
+        max-width: 30vw;
+        height: 15rem;
+    }
+
+    #options {
+        display: grid;
+        grid-template-columns: 20vw 20vw;
+        gap: 1rem;
+        justify-content: center;
+        margin-top: 2rem;
+    }
+
+    #shop {
+        width: 100%;
+    }
+
+    #guess-game p {
+        min-width: 60vw;
+    }
+
+    #shop {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    #shop h2, #shop p {
+        text-align: center;
+        margin: 0 auto;
+        min-width: 40vw;
+    }
+
+    .shop {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .shop  img {
+        margin: 0 auto;
+        min-width: 60vw;
+    }
+
+    .shop ul li {
+        text-align: left;
+        margin-left: 3rem;
+    }
+
+    legend {
+        max-width: 30vw;
+        grid-template-columns: 1/2;
+        grid-template-rows: 1;
+    }
+
+
 }
